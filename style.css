@@ -22,7 +22,7 @@ ul{padding-inline-start:22px;margin:0 0 14px}
 li{margin-bottom:6px}
 .tbl{overflow-x:auto;margin:6px 0 18px;border:1px solid var(--line);border-radius:12px}
 table{border-collapse:collapse;width:100%;font-size:15px;min-width:0}
-th,td{padding:10px 12px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line)}
+th,td{padding:10px 12px;text-align:start;vertical-align:top;border-bottom:1px solid var(--line)}
 th{background:#F4F7F6;color:var(--p);font-weight:600}
 tr:last-child td{border-bottom:0}
 .hero{text-align:center;padding:44px 28px}
@@ -32,3 +32,5 @@ tr:last-child td{border-bottom:0}
 .note{text-align:center}
 footer{color:var(--muted);font-size:14px;padding:24px 0 40px;text-align:center}
 @media (max-width:560px){body{font-size:16px}table{font-size:13.5px}th,td{padding:8px}article,.hero,.note{padding:22px 18px 14px}h1{font-size:25px}.hero h1{font-size:26px}}
+nav a.lang{border:1px solid rgba(255,255,255,.35);margin-inline-start:6px}
+[dir=ltr] body,body[dir=ltr]{line-height:1.7}
